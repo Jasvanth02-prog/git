@@ -2,7 +2,7 @@
 
 Git is a tool for tracking changes in files and collaborating on projects.
 
-bug branch.
+bug 2 branch.
 
 ## Basic commands
 
